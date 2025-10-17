@@ -1,0 +1,5 @@
+xstSetField('library "test_for_auto")
+xstSetField('strmFile "/hpc/home/junjiaru/junjia/AI_assisted/EMX_work/test_for_auto_OCTAGONAL_IND_23.work/OCTAGONAL_IND_23.gds")
+xstSetField('topCell "OCTAGONAL_IND_23")
+xstSetField('logFile "/hpc/home/junjiaru/junjia/AI_assisted/EMX_work/test_for_auto_OCTAGONAL_IND_23.work/strmOut.log")
+xstOutDoTranslate()

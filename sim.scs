@@ -1,0 +1,26 @@
+simulator lang=spectre
+subckt for_import(p0 p1 p2 gnd)
+model spar nport file="/hpc/home/junjiaru/junjia/AI_assisted/EMX_work/test_for_auto_OCTAGONAL_IND_19.work/OCTAGONAL_IND_19.s3p"
+xsp ( p0 gnd p1 gnd p2 gnd) spar
+ends for_import
+v_1_1 (p_1_1 0) vsource mag=-1
+v_1_2 (p_1_2 0) vsource mag=0
+v_1_3 (p_1_3 0) vsource mag=0
+x_1 (p_1_1 p_1_2 p_1_3 0) for_import
+save v_1_1:p v_1_2:p v_1_3:p
+v_2_1 (p_2_1 0) vsource mag=0
+v_2_2 (p_2_2 0) vsource mag=-1
+v_2_3 (p_2_3 0) vsource mag=0
+x_2 (p_2_1 p_2_2 p_2_3 0) for_import
+save v_2_1:p v_2_2:p v_2_3:p
+v_3_1 (p_3_1 0) vsource mag=0
+v_3_2 (p_3_2 0) vsource mag=0
+v_3_3 (p_3_3 0) vsource mag=-1
+x_3 (p_3_1 p_3_2 p_3_3 0) for_import
+save v_3_1:p v_3_2:p v_3_3:p
+Y ac start=0.000000e+00 stop=2.500000e+10 step=1.000000e+08
+xsp (p_1 p_2 p_3 0) for_import
+port1 (p_1 0) port
+port2 (p_2 0) port
+port3 (p_3 0) port
+S sp start=0.000000e+00 stop=2.500000e+10 step=1.000000e+08 ports=[ port1 port2 port3]
